@@ -1,5 +1,8 @@
 # Change Log
 
+## 3.1.0
+* Dependency updates, including Spring Boot 4.1 -> 4.2, which comes with deprecations
+
 ## 3.0.0
 * Migrate jackson to version 3
 
